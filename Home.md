@@ -1,0 +1,10 @@
+Welcome to the MIDI.js wiki!
+
+
+https://aibolem.github.io/MIDI.js/examples/MIDIPlayer.html
+
+nothing, but
+
+https://aibolem.github.io/MIDI.js/examples/Basic.html
+
+https://aibolem.github.io/MIDI.js/examples/WhitneyMusicBox.html
