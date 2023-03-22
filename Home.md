@@ -8,3 +8,7 @@ nothing, but
 https://aibolem.github.io/MIDI.js/examples/Basic.html
 
 https://aibolem.github.io/MIDI.js/examples/WhitneyMusicBox.html
+
+
+https://ibanknatoprad.github.io/jazz-midi/test.html
+
