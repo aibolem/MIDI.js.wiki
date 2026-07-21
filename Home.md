@@ -1,4 +1,4 @@
-Welcome to the MIDI.js wiki!
+[Welcome to the MIDI.js wiki!](https://github.com/aibolem/MIDI.js/wiki/Home/)
 
 
 https://aibolem.github.io/MIDI.js/examples/MIDIPlayer.html
