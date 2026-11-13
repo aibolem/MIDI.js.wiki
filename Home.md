@@ -12,3 +12,6 @@ https://aibolem.github.io/MIDI.js/examples/WhitneyMusicBox.html
 
 https://ibanknatoprad.github.io/jazz-midi/test.html
 
+Midi Repos
+
+https://blitter.com/~russtopia/MIDI/~jglatt/progs/software.htm
